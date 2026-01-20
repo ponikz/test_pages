@@ -3,7 +3,7 @@ description: "Небольшие заметки о разработке, про�
 lang: ru
 timezone: Europe/Moscow
 
-baseurl: "/chia"
+baseurl: "/test_pages"
 
 markdown: kramdown
 highlighter: rouge
